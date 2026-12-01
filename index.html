@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CodeMind · Local benchmark results</title>
+  <style>
+    :root { color-scheme: light; background: #f4f5ef; color: #152d25; font: 17px/1.55 "Segoe UI", sans-serif; }
+    main { max-width: 43rem; margin: auto; padding: 3rem clamp(1rem,5vw,3rem); }
+    a { color: #155640; } h1 { margin: 2rem 0 0; font: bold clamp(3rem,9vw,5rem)/1.1 Georgia,serif; }
+    h2 { font: bold 1.7rem Georgia,serif; margin-top: 2.3rem; }
+    table { width: 100%; border-collapse: collapse; background: white; font-variant-numeric: tabular-nums; }
+    th, td { padding: .75rem; border-bottom: 1px solid #c8d1c9; text-align: left; }
+    thead { background: #234536; color: white; }
+  </style>
+</head>
+<body><main>
+  <nav aria-label="Site"><a href="https://su394611-del.github.io/">AI Lab home</a></nav>
+  <h1>CodeMind</h1>
+  <p>CodeMind is an offline code-completion model. We tested saved Python answers from the TPU-trained checkpoint on 18 coding tasks.</p>
+  <h2 id="results">Local benchmark results</h2>
+  <table aria-labelledby="results"><thead><tr><th scope="col">Test suite</th><th scope="col">Tasks passed</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">HumanEval</th><td>4 of 10</td></tr>
+    <tr><th scope="row">HumanEval+</th><td>4 of 10</td></tr>
+    <tr><th scope="row">MBPP</th><td>2 of 8</td></tr>
+    <tr><th scope="row">MBPP+</th><td>1 of 8</td></tr>
+  </tbody></table>
+  <h2>How to read the scores</h2>
+  <p>The local evaluator ran the original tests and then checked the passing answers against additional cases in each “+” suite. One of the two passing MBPP answers failed the expanded tests. Each pair of rows covers the same tasks.</p>
+  <p>These counts describe the 10 HumanEval and eight MBPP answers available in this run. Full-suite performance remains unmeasured.</p>
+  <p><a href="https://github.com/su394611-del/Code-Mind">CodeMind repository</a></p>
+</main></body></html>
