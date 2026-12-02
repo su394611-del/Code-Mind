@@ -1,0 +1,63 @@
+{
+  "name": "codemind",
+  "displayName": "CodeMind: Offline Code Completion",
+  "description": "Offline fill-in-the-middle inline code completion for Python, Java, JavaScript and TypeScript. The model runs on your machine; your code never leaves it.",
+  "version": "0.1.0",
+  "publisher": "sudhanshu42844",
+  "license": "Apache-2.0",
+  "icon": "icon.png",
+  "repository": { "type": "git", "url": "https://github.com/su394611-del/Code-Mind" },
+  "homepage": "https://su394611-del.github.io/codemind/",
+  "bugs": { "url": "https://github.com/su394611-del/Code-Mind/issues" },
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Programming Languages", "Machine Learning", "Other"],
+  "keywords": ["code completion", "fill-in-the-middle", "offline", "local LLM", "autocomplete", "codemind"],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:python",
+    "onLanguage:java",
+    "onLanguage:javascript",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescript",
+    "onLanguage:typescriptreact"
+  ],
+  "contributes": {
+    "commands": [
+      { "command": "codemind.suggest", "title": "Suggest at Cursor", "category": "CodeMind" },
+      { "command": "codemind.toggle", "title": "Turn Inline Completions On/Off", "category": "CodeMind" },
+      { "command": "codemind.restart", "title": "Restart the Model", "category": "CodeMind" },
+      { "command": "codemind.showLog", "title": "Show Log", "category": "CodeMind" },
+      { "command": "codemind.showMenu", "title": "Options", "category": "CodeMind" }
+    ],
+    "keybindings": [
+      { "command": "codemind.suggest", "key": "ctrl+alt+space", "mac": "cmd+alt+space", "when": "editorTextFocus && !editorReadonly" }
+    ],
+    "configuration": {
+      "title": "CodeMind",
+      "properties": {
+        "codemind.enabled": { "type": "boolean", "default": true, "description": "Show CodeMind inline completions while you type." },
+        "codemind.modelPath": {
+          "type": "string",
+          "default": "sudhanshu42844/codemind-1.5b-fp32",
+          "markdownDescription": "Local model folder (recommended, for example `D:\\codemind-bucket\\checkpoints\\codemind-all-bf16`) or a Hugging Face model id. A Hugging Face id is downloaded once on first use; a local folder runs with no network access at all."
+        },
+        "codemind.pythonPath": { "type": "string", "default": "python", "description": "Python executable with torch and transformers installed (bitsandbytes too for 4-bit on CUDA)." },
+        "codemind.device": { "type": "string", "enum": ["auto", "cuda", "cpu"], "default": "auto", "description": "Where the model runs. auto uses an NVIDIA GPU when PyTorch can see one." },
+        "codemind.quantization": {
+          "type": "string", "enum": ["4bit", "none"], "default": "4bit",
+          "markdownDescription": "On CUDA, `4bit` loads NF4 weights (about 1.2 GB of GPU memory, needs `bitsandbytes`); `none` loads 16-bit weights (about 3.5 GB). Ignored on CPU."
+        },
+        "codemind.multiline": { "type": "boolean", "default": false, "description": "Allow suggestions longer than one line." },
+        "codemind.maxNewTokens": { "type": "integer", "default": 64, "minimum": 8, "maximum": 512, "description": "Maximum tokens per suggestion." },
+        "codemind.debounceMs": { "type": "integer", "default": 175, "minimum": 0, "maximum": 2000, "description": "Pause after typing before a suggestion is requested (milliseconds)." },
+        "codemind.prefixTokens": { "type": "integer", "default": 1024, "minimum": 64, "maximum": 8192, "description": "Tokens of code before the cursor sent to the model." },
+        "codemind.suffixTokens": { "type": "integer", "default": 512, "minimum": 0, "maximum": 4096, "description": "Tokens of code after the cursor sent to the model." },
+        "codemind.preload": { "type": "boolean", "default": true, "description": "Load the model as soon as a supported file is open." },
+        "codemind.logTimings": { "type": "boolean", "default": false, "description": "Write the time of each suggestion to the CodeMind output channel." }
+      }
+    }
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce@latest package"
+  }
+}

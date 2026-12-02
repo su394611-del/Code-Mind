@@ -32,6 +32,7 @@ sliding-window attention and a sparse mixture of low-rank adapter experts, and i
 | `offline/` | **CodeMind code:** FIM data preparation, TPU SFT, sparse MoE, local runners, evaluation, VS Code extension prototype |
 | `tpu/` | **CodeMind code:** PowerShell/Bash scripts to create, set up, run, download from and delete the Cloud TPU VM |
 | `run_codemind_benchmark.ps1`, `.cmd` | Run the CodeMind-vs-Qwen benchmark: a 10-task quick check, then the full run |
+| `vscode-extension/` | **CodeMind for VS Code:** offline inline completions using the DPO model ([install](vscode-extension/README.md)) |
 | `index.html` | The benchmark results page served by GitHub Pages |
 | `finetuning/`, `examples/`, `demo/`, `qwencoder-eval/`, `source/` | Reference code from the [Qwen2.5-Coder repository](https://github.com/QwenLM/Qwen2.5-Coder) (Apache-2.0). `offline/eval_codegen.py` uses the benchmark data in `qwencoder-eval/base`. |
 
@@ -102,6 +103,14 @@ python3 offline/sft_tpu.py --data data/fim-stack/train --eval-data data/fim-stac
 Output: `checkpoints/codemind_sft/final/base/` (bf16 Qwen2 checkpoint + tokenizer) and
 `final/moe.safetensors` (routers and adapters). The `base/` folder is the input to the RLHF stage.
 
+
+## VS Code extension
+
+`vscode-extension/` contains **CodeMind for VS Code**: grey inline suggestions while you type in
+Python, Java, JavaScript and TypeScript, from the DPO model running in a local Python process.
+Install the `.vsix` with **Extensions → ⋯ → Install from VSIX…**, then set **CodeMind: Model Path** to a
+local model folder or leave the Hugging Face default. See [vscode-extension/README.md](vscode-extension/README.md).
+It replaces the earlier `offline/vscode-fim` prototype.
 
 ## Evaluation
 
