@@ -22,7 +22,9 @@ with DPO on preference pairs verified by real unit tests.
 
 ## Install
 
-1. In VS Code, open **Extensions** → **⋯** → **Install from VSIX…** and choose `codemind-0.1.0.vsix`.
+1. Download **[codemind-0.1.0.vsix](https://github.com/su394611-del/Code-Mind/raw/main/vscode-extension/dist/codemind-0.1.0.vsix)** (25 KB; SHA-256 `73a3aad14fba62d62a9ca60c76c3d1dce6f32a2c5b90dc1d5260036dc1879264`).
+   In VS Code, open **Extensions** → **⋯** → **Install from VSIX…** and choose it
+   (or run `code --install-extension codemind-0.1.0.vsix`).
 2. Open **Settings** → search **CodeMind**:
    - **Model Path**: your local model folder, for example `D:\codemind-bucket\checkpoints\codemind-all-bf16`,
      or leave the default `sudhanshu42844/codemind-1.5b-fp32` to download it.

@@ -108,7 +108,7 @@ Output: `checkpoints/codemind_sft/final/base/` (bf16 Qwen2 checkpoint + tokenize
 
 `vscode-extension/` contains **CodeMind for VS Code**: grey inline suggestions while you type in
 Python, Java, JavaScript and TypeScript, from the DPO model running in a local Python process.
-Install the `.vsix` with **Extensions → ⋯ → Install from VSIX…**, then set **CodeMind: Model Path** to a
+**[Download codemind-0.1.0.vsix](https://github.com/su394611-del/Code-Mind/raw/main/vscode-extension/dist/codemind-0.1.0.vsix)** and install it with **Extensions → ⋯ → Install from VSIX…**, then set **CodeMind: Model Path** to a
 local model folder or leave the Hugging Face default. See [vscode-extension/README.md](vscode-extension/README.md).
 It replaces the earlier `offline/vscode-fim` prototype.
 
