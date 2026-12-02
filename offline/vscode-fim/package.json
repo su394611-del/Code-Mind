@@ -1,0 +1,40 @@
+{
+  "name": "qwen-local-fim",
+  "displayName": "Qwen Local FIM",
+  "description": "Inline code suggestions from the local trained Qwen MoE.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "engines": { "vscode": "^1.96.0" },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:python",
+    "onLanguage:java",
+    "onLanguage:javascript",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescript",
+    "onLanguage:typescriptreact",
+    "onCommand:qwenLocalFim.suggest"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "Qwen Local FIM",
+      "properties": {
+        "qwenLocalFim.pythonPath": {
+          "type": "string",
+          "default": "python",
+          "description": "Python executable with PyTorch, Transformers, and bitsandbytes installed."
+        }
+      }
+    },
+    "commands": [
+      { "command": "qwenLocalFim.suggest", "title": "Qwen FIM: Suggest at Cursor" }
+    ],
+    "keybindings": [
+      {
+        "command": "qwenLocalFim.suggest",
+        "key": "ctrl+alt+space",
+        "when": "editorTextFocus && !editorReadonly"
+      }
+    ]
+  }
+}
