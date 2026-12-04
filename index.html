@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<link rel="preconnect" href="https://huggingface.co">
 <meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; script-src 'self'; script-src-attr 'none'; frame-src 'none'; worker-src 'self'; form-action 'none'">
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <meta content="#070e1c" name="theme-color"/>
@@ -41,8 +40,9 @@
   <h1>CodeMind</h1>
   <p class="watch">Local benchmark results</p>
   <p class="lede">CodeMind is an offline code-completion model. I evaluated CodeMind locally using a GPU and tested its Python answers on 18 coding tasks.</p>
+  <aside aria-labelledby="v2-title" class="cm-roadmap"><p class="cm-roadmap-kicker">Roadmap</p><h2 id="v2-title">CodeMind V2</h2><p>I’m aiming to outscore Codex and Cursor on coding benchmarks. I plan to roll out V2 within the next two weeks, by 15 December 2026.</p></aside>
   <section aria-labelledby="results" class="model-eval cm-eval">
-    <div class="me-head"><div><p class="me-kicker">Model evaluation · 2026-12-01</p><aside aria-labelledby="v2-title" style="margin:2rem 0;padding:1.5rem;background:#234536;color:white;border-radius:.5rem"><h2 id="v2-title" style="margin:0">CodeMind V2 roadmap</h2><p style="margin-bottom:0">I’m aiming to outscore Codex and Cursor on coding benchmarks. I plan to roll out V2 within the next two weeks, by December 15, 2026.</p></aside>
+    <div class="me-head"><div><p class="me-kicker">Model evaluation · 2026-12-01</p>
   <h2 id="results">Local benchmark results</h2></div><p>Tasks passed per test suite. Each “+” suite reruns the passing answers against additional cases; each pair covers the same tasks.</p></div>
     <div class="me-cards">
       <article class="me-model"><div class="me-model-top"><span>HumanEval</span><span>10 tasks</span></div><h3>Write a function from its docstring</h3><p class="me-size">Original tests</p><p class="me-big"><b>4 of 10</b><span>passed</span></p>
@@ -56,8 +56,8 @@
   </section>
   <section class="cm-section">
     <h2>How to read the scores</h2>
-    <p>The local evaluator ran the original tests and then checked the passing answers against additional cases in each “+” suite. One of the two passing MBPP answers failed the expanded tests. Each pair of rows covers the same tasks.</p>
-    <p>These counts describe the 10 HumanEval and eight MBPP answers available in this run. Full-suite performance remains unmeasured.</p>
+    <p>The local evaluator ran the original tests and then checked the passing answers against additional cases in each “+” suite. One of the two passing MBPP answers failed the expanded tests.</p>
+    <p>These counts describe the 10 HumanEval and 8 MBPP answers available in this run. Full-suite performance remains unmeasured.</p>
   </section>
   <div class="actions">
     <a class="btn btn-primary" href="/codemind/">Read about CodeMind</a>
