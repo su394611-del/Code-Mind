@@ -11,7 +11,7 @@ deleted; do that after checking the files.
 param(
     [string]$Name = "codemind-v6e8",
     [string]$Zone = "asia-northeast1-b",
-    [string]$Project = "codemind-516306",
+    [string]$Project = "code12345",
     [string]$Target = "C:\HF_Projects\1\2\7",
     [switch]$All
 )
