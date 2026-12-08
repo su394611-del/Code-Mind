@@ -1,5 +1,7 @@
 torch
-transformers==4.39.1
+# Hybrid attention needs Qwen2 `layer_types` and the sliding-window mask (4.53+), and the
+# training scripts load models with `dtype=` (4.56+). tpu/setup_tpu.sh installs 5.20.2.
+transformers>=4.56
 accelerate
 safetensors
 vllm
