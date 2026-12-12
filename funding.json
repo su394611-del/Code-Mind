@@ -1,0 +1,277 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Sudhanshu Shukla",
+    "email": "sudhanshu4284@gmail.com",
+    "description": "Independent AI/ML researcher in Bengaluru, India. I maintain a public portfolio of language models, developer tools and reproducible machine learning implementations.",
+    "webpageUrl": {
+      "url": "https://su394611-del.github.io/"
+    }
+  },
+  "projects": [
+    {
+      "guid": "medsparse",
+      "name": "MedSparse Healthcare LLM — From Scratch, Pretraining & Medical SFT",
+      "description": "End-to-end PyTorch implementation of MedSparse Healthcare, a Mixtral-inspired sparse Mixture-of-Experts language model: a healthcare-focused tokenizer, biomedical pretraining from randomly initialized weights, and full-parameter medical supervised fine-tuning. Explore the four-expert, top-2-routed decoder architecture, training checkpoints, evaluation workflow, and three separately hosted Hugging Face model releases, the newest fine-tuned on the",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/MedSparse-Healthcare-LLM-From-Scratch/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "rag-service",
+      "name": "Multi-Tenant Retrieval & RAG Service",
+      "description": "Qdrant, FastAPI, tenant-scoped retrieval and semantic caching; returns retrieved passages rather than unverified generated answers.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/RAG-service/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/RAG-service"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "langgraph-agents",
+      "name": "Multi-Agent Workflows with LangGraph",
+      "description": "StateGraph workflows, Pydantic validation, reducers, MessagesState and reusable HR/IT subgraphs.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/Multi-agents-using-LangGraph/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/Multi-agents-using-LangGraph"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "pretraining-finetuning",
+      "name": "LLM Fine-Tuning & Preference Optimization",
+      "description": "Qwen2.5 LoRA tuning with separate SmolLM-based SFT→DPO and ORPO pipelines, using version-isolated training stacks.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/Pre-training-and-Fine-tuning/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/Pre-training-and-Fine-tuning"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "distributed-training",
+      "name": "Distributed LLM Training with PyTorch DDP",
+      "description": "torchrun workers, DistributedSampler, gradient synchronization and Qwen LoRA training workflows with independent model replicas.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/Distributed-Data-Parallel-Processing/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/Distributed-Data-Parallel-Processing"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "parallel-inference",
+      "name": "Parallel LLM Batch Inference",
+      "description": "Qwen2.5 batch sentiment inference with Python worker queues, per-device model replicas, JSONL validation and ordered outputs.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/Parallel-LLM-Inference/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/Parallel-LLM-Inference"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "transformer-encoder",
+      "name": "Transformer Encoder from Scratch",
+      "description": "Custom multi-head self-attention, positional encoding, pre-LayerNorm blocks and classification on Yelp-style review data.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/LLM-from-scratch/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/LLM-from-scratch"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "distilbert-tuning",
+      "name": "DistilBERT Full vs. Frozen Fine-Tuning",
+      "description": "Full-encoder fine-tuning compared with frozen-backbone classification, weighted F1, confusion matrices and saved checkpoints.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/Full-Fine-Training-Pre-Training-Mid-Training/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/Full-Fine-Training-Pre-Training-Mid-Training"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "transformer-evaluation",
+      "name": "Transformer Training & Model Evaluation",
+      "description": "DistilBERT-based support-text classification, full and frozen-backbone configurations, evaluation and prediction outputs.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/Transformers-Training/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/Transformers-Training"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "market-workflow",
+      "name": "MCP & LangGraph Market Workflow Simulation",
+      "description": "LangChain tools, LangGraph routing and STDIO/HTTP MCP servers for simulated stock quotes, synthetic news and non-executing trade actions.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/Stock-market-trading-Application-using-MCP-langchain-langgraph/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/Stock-market-trading-Application-using-MCP-langchain-langgraph"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "tiny-gpt",
+      "name": "Tiny GPT-Style Language Model from Scratch",
+      "description": "1.06M-parameter decoder-only GPT-style model trained from random weights on a TinyStories subset, with a custom BPE tokenizer, CUDA training and Hugging Face-compatible checkpoint export.",
+      "webpageUrl": {
+        "url": "https://huggingface.co/sudhanshu42844/my-tiny-llm"
+      },
+      "repositoryUrl": {
+        "url": "https://huggingface.co/sudhanshu42844/my-tiny-llm"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "codemind",
+      "name": "CodeMind — Offline Code Completion",
+      "description": "A 1.54B offline coding model built on Qwen2.5-Coder-1.5B Base with hybrid sliding-window attention and sparse adapter experts. Fine-tuned on 2M fill-in-the-middle examples, then aligned with DPO on 402 test-verified preference pairs across Python, Java, JavaScript and TypeScript. Runs fully offline on your own laptop.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/codemind/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/Code-Mind"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "oncotrace",
+      "name": "OncoTrace — Cancer-Vaccine Evidence Model",
+      "description": "A 40.6M-parameter sparse Mixture-of-Experts language model built from scratch, with hybrid sliding-window attention and 16 fine-grained experts plus a shared expert. Pre-trained on 2.1B tokens of PubMed, fine-tuned on 617k cancer-vaccine Q&A pairs from MIRIAD, then aligned with DPO on 58,872 preference pairs. Runs fully in your browser. Launched on 7 December 2026.",
+      "webpageUrl": {
+        "url": "https://su394611-del.github.io/oncotrace/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/su394611-del/OncoTrace"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    },
+    {
+      "guid": "medsparse-miriad-sft",
+      "name": "MedSparse MIRIAD SFT (checkpoint)",
+      "description": "The newest of the three MedSparse 38.8M-parameter MoE releases: a full-parameter fine-tune on the MIRIAD 5.8M medical Q&A dataset. Held-out perplexity 59.6 on the 80 medical-o1 answers, down from 253 on Medical SFT and 692 on Pretrained. On held-out MIRIAD papers: 3 of 15 answers correct or mostly correct. For research use only. The model card documents the training data terms and medical-use restrictions.",
+      "webpageUrl": {
+        "url": "https://huggingface.co/sudhanshu42844/medsparse-healthcare-miriad-sft"
+      },
+      "repositoryUrl": {
+        "url": "https://huggingface.co/sudhanshu42844/medsparse-healthcare-miriad-sft"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "machine-learning"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "contact",
+        "type": "other",
+        "description": "Please contact the maintainer by email to arrange grant disbursement."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "benchmarks",
+        "status": "active",
+        "name": "CodeMind reproducible inference benchmarks",
+        "description": "Across this portfolio, the proposed use of funds is to rent GPUs, maintain evaluation scripts and document paired 4-bit and 8-bit CodeMind runs. Publish scripts, peak memory, throughput, HumanEval and MBPP results, and actual GPU hours.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "contact"
+        ]
+      }
+    ]
+  }
+}
