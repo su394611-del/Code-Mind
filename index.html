@@ -41,7 +41,7 @@
   <h1>CodeMind</h1>
   <p class="watch">Local benchmark results</p>
   <p class="lede">CodeMind is an offline code-completion model. I evaluated CodeMind locally using a GPU and tested its Python answers on 18 coding tasks.</p>
-  <aside aria-labelledby="v2-title" class="cm-roadmap"><p class="cm-roadmap-kicker">Roadmap</p><h2 id="v2-title">CodeMind V2</h2><p>I’m aiming to outscore Codex and Cursor on coding benchmarks. CodeMind V2 comes on <time datetime="2026-12-23">23 December 2026</time>.</p></aside>
+  <aside aria-labelledby="v2-title" class="cm-roadmap"><p class="cm-roadmap-kicker">Roadmap</p><h2 id="v2-title">CodeMind V2</h2><p>CodeMind V2 fills in missing code offline, in Python, Java, JavaScript and TypeScript. It adds Engram conditional memory: hashed lookup tables, loaded with the model, that recall common code patterns (Cheng et al., 2026, <cite><a href="https://arxiv.org/abs/2601.07372">Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models</a></cite>).</p><p>On a development set of 1,000 gaps, it wrote the exact missing code 32.4% of the time, against 28.1% for Qwen2.5-Coder-1.5B and 10.4% for V1. It is weaker than Qwen at writing whole functions, and it has not been compared with Cursor or Codex.</p><p>CodeMind V2 comes on <time datetime="2026-12-23">23 December 2026</time>. <a href="/codemind/v2/">Read the CodeMind V2 research page</a>.</p></aside>
   <section aria-labelledby="results" class="model-eval cm-eval">
     <div class="me-head"><div><p class="me-kicker">Model evaluation · 2026-12-01</p>
   <h2 id="results">Local benchmark results</h2></div><p>Tasks passed per test suite. Each “+” suite reruns the passing answers against additional cases; each pair covers the same tasks.</p></div>
