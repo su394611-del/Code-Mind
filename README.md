@@ -11,6 +11,9 @@ sliding-window attention and a sparse mixture of low-rank adapter experts, and i
 2. **RLHF with DPO** on 402 preference pairs where the chosen completion passed its unit tests
    and the rejected one failed them.
 
+> **CodeMind V2** has its own repository, [Code-Mind-V2](https://github.com/su394611-del/Code-Mind-V2). It is source-available,
+> for non-commercial use only. CodeMind V2.1 will be fully open source. This repository (V1) stays Apache-2.0.
+
 | | |
 |---|---|
 | Model weights and card | [sudhanshu42844/codemind-1.5b-fp32](https://huggingface.co/sudhanshu42844/codemind-1.5b-fp32) |
