@@ -201,6 +201,12 @@ the SFT and DPO models is still to do (`python -m codemind_rlhf eval`).
 - **Java yields the fewest pairs** (68 of 500 problems); compile errors are the first suspect.
 - **Short training context.** SFT used 512-token examples; much longer files are untested.
 
+## Technical report
+
+Shukla, S. (2026). *CodeMind V1: Technical and Reproducibility Report*. Zenodo. [zenodo.org/records/25662953](https://zenodo.org/records/25662953) · DOI [10.5281/zenodo.25662953](https://doi.org/10.5281/zenodo.25662953) · [PDF](https://su394611-del.github.io/Code-Mind/reports/codemind-v1-technical-report.pdf) · ORCID [0009-0008-1660-1544](https://orcid.org/0009-0008-1660-1544)
+
+On the benchmark in the report, V1 scores below its base model: 10.4% exact match on 1,000 held-out gaps, against 28.1% for Qwen2.5-Coder-1.5B.
+
 ## Licence and sources
 
 Apache-2.0 (see `LICENSE`). The reference folders from Qwen2.5-Coder keep their original Apache-2.0
