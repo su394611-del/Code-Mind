@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="site.css?v=20261226-report">
 <meta property="og:image:alt" content="Sudhanshu Shukla's AI Lab — AI and Generative AI engineering and research">
 <meta name="twitter:image:alt" content="Sudhanshu Shukla's AI Lab — AI and Generative AI engineering and research">
+<link rel="stylesheet" href="/assets/diagrams/diagrams.css?v=20261230-1">
 </head>
 <body class="ailab-page">
 <!-- ailab:header:start --><a class="ailab-skip" href="#ailab-content">Skip to content</a><header class="ailab-header ailab-sticky" id="ailab-top"><div class="ailab-wrap ailab-bar"><a class="ailab-brand" href="/" aria-label="Sudhanshu Shukla AI Lab · GenAI Engineering home"><span class="ailab-mark" aria-hidden="true">SS</span><span class="ailab-brand-text"><strong>Sudhanshu Shukla</strong> <small>AI Lab · GenAI Engineering</small></span></a><nav class="ailab-nav" aria-label="AI Lab"><details class="ailab-dd"><summary class="ailab-link">Projects<svg class="ailab-chev" aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><div class="ailab-dd-panel"><div class="ailab-dd-grid"><div><div class="ailab-dd-group"><p class="ailab-group-label">Model training</p><ul><li><a class="ailab-proj" href="/MedSparse-Healthcare-LLM-From-Scratch/">MedSparse Healthcare LLM<small>38.8M sparse MoE, trained from scratch</small></a></li><li><a class="ailab-proj" href="/Pre-training-and-Fine-tuning/">LLM Fine-Tuning &amp; Preference Optimization<small>LoRA, SFT, DPO and ORPO</small></a></li><li><a class="ailab-proj" href="/Distributed-Data-Parallel-Processing/">Distributed LLM Training with PyTorch DDP<small>torchrun, Gloo/NCCL, LoRA</small></a></li><li><a class="ailab-proj" href="/LLM-from-scratch/">Transformer Encoder from Scratch<small>Hand-built attention in PyTorch</small></a></li><li><a class="ailab-proj" href="/Full-Fine-Training-Pre-Training-Mid-Training/">DistilBERT Full vs. Frozen Fine-Tuning<small>Full encoder vs head-only training</small></a></li><li><a class="ailab-proj" href="/Transformers-Training/">Transformer Training &amp; Model Evaluation<small>DistilBERT classification walkthrough</small></a></li><li><a class="ailab-proj" href="https://huggingface.co/sudhanshu42844/my-tiny-llm" target="_blank" rel="noopener noreferrer">Tiny GPT-Style Language Model<span class="ailab-ext" aria-hidden="true"> ↗</span><small>1.06M parameters, on Hugging Face</small></a></li><li><a class="ailab-proj" href="https://huggingface.co/sudhanshu42844/medsparse-healthcare-miriad-sft" target="_blank" rel="noopener noreferrer">MedSparse MIRIAD SFT<span class="ailab-ext" aria-hidden="true"> ↗</span><small>Medical Q&amp;A checkpoint, on Hugging Face</small></a></li></ul></div></div><div><div class="ailab-dd-group"><p class="ailab-group-label">Retrieval &amp; RAG</p><ul><li><a class="ailab-proj" href="/RAG-service/">Multi-Tenant RAG Service<small>Qdrant, FastAPI, tenant isolation</small></a></li></ul></div><div class="ailab-dd-group"><p class="ailab-group-label">Research projects</p><ul><li><a class="ailab-proj" href="/oncotrace/">MedSparse OncoTrace<small>Launched on 7 December 2026</small></a></li><li><a class="ailab-proj" href="/Code-Mind-V2/">CodeMind V2<small>Source-available, 23 December 2026</small></a></li><li><a class="ailab-proj" href="/codemind/">CodeMind<small>Coding model</small></a></li></ul></div><div class="ailab-dd-group"><p class="ailab-group-label">Agents &amp; MCP</p><ul><li><a class="ailab-proj" href="/Multi-agents-using-LangGraph/">Multi-Agent Workflows with LangGraph<small>StateGraph, reducers, subgraphs</small></a></li><li><a class="ailab-proj" href="/Stock-market-trading-Application-using-MCP-langchain-langgraph/">MCP &amp; LangGraph Market Simulation<small>MCP servers and a ReAct tool loop</small></a></li></ul></div><div class="ailab-dd-group"><p class="ailab-group-label">Inference &amp; scale</p><ul><li><a class="ailab-proj" href="/Parallel-LLM-Inference/">Parallel LLM Batch Inference<small>Per-GPU replicas, ordered JSONL</small></a></li></ul></div></div></div><a class="ailab-dd-all" href="/#projects">Browse all 15 projects <span aria-hidden="true">→</span></a></div></details><a class="ailab-link" href="/research/">Research</a><a class="ailab-link" href="/oncotrace/">MedSparse OncoTrace</a><details class="ailab-dd ailab-dd-sm" data-menu="codemind"><summary class="ailab-link is-current">CodeMind<svg class="ailab-chev" aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><div class="ailab-dd-panel"><ul><li><a class="ailab-proj" href="/Code-Mind-V2/">CodeMind V2<small>Source-available, 23 December 2026</small></a></li><li><a class="ailab-proj" href="/Code-Mind/" aria-current="page">CodeMind V1<small>Offline completion, setup and results</small></a></li><li><a class="ailab-proj" href="/codemind/">CodeMind overview<small>Compare V1 and V2</small></a></li></ul></div></details><a class="ailab-link" href="/playground/">Playground</a><a class="ailab-link" href="/contact.html">Contact</a><a class="ailab-gh" href="https://github.com/su394611-del" target="_blank" rel="noopener noreferrer"><svg class="ailab-ico" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .9C5.86.9.9 5.88.9 12.03c0 4.92 3.19 9.1 7.62 10.57.56.1.76-.24.76-.54v-2.11c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1.01 1.73 2.65 1.23 3.3.94.1-.73.39-1.23.72-1.52-2.47-.28-5.07-1.24-5.07-5.5 0-1.21.44-2.19 1.15-2.96-.12-.28-.5-1.4.11-2.91 0 0 .94-.3 3.06 1.13a10.67 10.67 0 0 1 5.58 0c2.12-1.44 3.05-1.13 3.05-1.13.61 1.51.23 2.63.11 2.91.72.77 1.15 1.75 1.15 2.97 0 4.26-2.6 5.21-5.08 5.49.4.35.75 1.04.75 2.1v3.12c0 .3.2.65.77.54 4.42-1.48 7.6-5.65 7.6-10.56C23.1 5.88 18.14.9 12 .9Z"/></svg><span>GitHub</span><span aria-hidden="true">↗</span></a></nav><details class="ailab-menu"><summary><svg class="ailab-menu-icon" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path class="ailab-burger" d="M2 4h12M2 8h12M2 12h12"/><path class="ailab-x" d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg><span>Menu</span></summary><nav class="ailab-menu-panel" aria-label="AI Lab menu"><p class="ailab-group-label">AI Lab</p><div class="ailab-menu-links"><a class="ailab-link" href="/">AI Lab home</a><a class="ailab-link" href="/#projects">All projects</a><a class="ailab-link" href="/research/">Research</a><a class="ailab-link" href="/oncotrace/">MedSparse OncoTrace</a><details class="ailab-sub" data-menu="codemind"><summary class="ailab-link is-current">CodeMind<svg class="ailab-chev" aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><div class="ailab-sub-panel"><ul><li><a class="ailab-proj" href="/Code-Mind-V2/">CodeMind V2<small>Source-available, 23 December 2026</small></a></li><li><a class="ailab-proj" href="/Code-Mind/" aria-current="page">CodeMind V1<small>Offline completion, setup and results</small></a></li><li><a class="ailab-proj" href="/codemind/">CodeMind overview<small>Compare V1 and V2</small></a></li></ul></div></details><a class="ailab-link" href="/playground/">Playground</a><a class="ailab-link" href="/contact.html">Contact</a><a class="ailab-link" href="https://github.com/su394611-del" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div><p class="ailab-group-label">Projects</p><ul><li><a class="ailab-proj" href="/MedSparse-Healthcare-LLM-From-Scratch/">MedSparse Healthcare LLM<small>38.8M sparse MoE, trained from scratch</small></a></li><li><a class="ailab-proj" href="/RAG-service/">Multi-Tenant RAG Service<small>Qdrant, FastAPI, tenant isolation</small></a></li><li><a class="ailab-proj" href="/Multi-agents-using-LangGraph/">Multi-Agent Workflows with LangGraph<small>StateGraph, reducers, subgraphs</small></a></li><li><a class="ailab-proj" href="/Pre-training-and-Fine-tuning/">LLM Fine-Tuning &amp; Preference Optimization<small>LoRA, SFT, DPO and ORPO</small></a></li><li><a class="ailab-proj" href="/Distributed-Data-Parallel-Processing/">Distributed LLM Training with PyTorch DDP<small>torchrun, Gloo/NCCL, LoRA</small></a></li><li><a class="ailab-proj" href="/Parallel-LLM-Inference/">Parallel LLM Batch Inference<small>Per-GPU replicas, ordered JSONL</small></a></li><li><a class="ailab-proj" href="/LLM-from-scratch/">Transformer Encoder from Scratch<small>Hand-built attention in PyTorch</small></a></li><li><a class="ailab-proj" href="/Full-Fine-Training-Pre-Training-Mid-Training/">DistilBERT Full vs. Frozen Fine-Tuning<small>Full encoder vs head-only training</small></a></li><li><a class="ailab-proj" href="/Transformers-Training/">Transformer Training &amp; Model Evaluation<small>DistilBERT classification walkthrough</small></a></li><li><a class="ailab-proj" href="/Stock-market-trading-Application-using-MCP-langchain-langgraph/">MCP &amp; LangGraph Market Simulation<small>MCP servers and a ReAct tool loop</small></a></li><li><a class="ailab-proj" href="https://huggingface.co/sudhanshu42844/my-tiny-llm" target="_blank" rel="noopener noreferrer">Tiny GPT-Style Language Model<span class="ailab-ext" aria-hidden="true"> ↗</span><small>1.06M parameters, on Hugging Face</small></a></li><li><a class="ailab-proj" href="https://huggingface.co/sudhanshu42844/medsparse-healthcare-miriad-sft" target="_blank" rel="noopener noreferrer">MedSparse MIRIAD SFT<span class="ailab-ext" aria-hidden="true"> ↗</span><small>Medical Q&amp;A checkpoint, on Hugging Face</small></a></li><li><a class="ailab-proj" href="/oncotrace/">MedSparse OncoTrace<small>Launched on 7 December 2026</small></a></li><li><a class="ailab-proj" href="/Code-Mind-V2/">CodeMind V2<small>Source-available, 23 December 2026</small></a></li><li><a class="ailab-proj" href="/codemind/">CodeMind<small>Coding model</small></a></li></ul></nav></details></div></header><!-- ailab:header:end -->
@@ -71,7 +72,102 @@
 <li><h3>Standard loading</h3><p>The published model is one 7.1 GB file in 32-bit. It loads with the Transformers library, with no custom code, and needs about 3.5 GB of GPU memory in 16-bit.</p></li>
 <li><h3>VS Code extension</h3><p>Suggestions appear as you pause. Tab accepts and Esc dismisses. The model runs in a local Python process.</p></li>
 </ul>
-<div class="go"><a href="/codemind/design/hld/">High-level design</a><a href="/codemind/design/lld/">Low-level design</a></div>
+<div class="go"><a href="/Code-Mind/design/flow/">Flow diagrams</a><a href="/codemind/design/hld/">High-level design</a><a href="/codemind/design/lld/">Low-level design</a></div>
+
+<!-- diagrams:start · from the project wiki, by su394611-del.github.io/tools/diagrams/build.py -->
+<div class="dia-set" v-pre>
+<h3 class="dia-heading">Interactive diagrams</h3>
+<p class="dia-lead">Zoom in, drag around, or select a box to see what it connects to. More in the <a href="https://github.com/su394611-del/Code-Mind/wiki" target="_blank" rel="noopener noreferrer">project wiki</a>.</p>
+<div class="dia-tabs" role="tablist" aria-label="Diagrams" hidden><button type="button" role="tab" id="dia-tab-1" aria-controls="dia-panel-1">Components</button><button type="button" role="tab" id="dia-tab-2" aria-controls="dia-panel-2">Build and release</button><button type="button" role="tab" id="dia-tab-3" aria-controls="dia-panel-3">Offline completion</button></div>
+<div class="dia-panel" id="dia-panel-1" role="tabpanel" aria-labelledby="dia-tab-1">
+<p class="dia-cap">The scripts and models behind CodeMind V1, from data to the editor.</p>
+<div class="dia" tabindex="0" role="region" aria-label="Diagram: Components"><pre class="mermaid" data-label="Components diagram" data-w="2418" data-h="1038">
+flowchart TB
+    subgraph Data[&quot;Data&quot;]
+        PFC[prepare_fim_corpus.py&lt;br/&gt;FIM shards from The Stack]
+        MPE[multipl_e.py&lt;br/&gt;Java/JS/TS problems with tests]
+        HEP[HumanEval+&lt;br/&gt;Python problems with tests]
+    end
+    subgraph Model[&quot;Model&quot;]
+        QW[Qwen2.5-Coder-1.5B Base]
+        HA[Hybrid attention&lt;br/&gt;window 96, full every 4th layer]
+        MOE[Sparse adapter MoE&lt;br/&gt;last 2 layers, top-2 of 4]
+    end
+    subgraph Train[&quot;Training&quot;]
+        SFT[sft_tpu.py&lt;br/&gt;FSDP on 8 chips]
+        GEN[Sampler&lt;br/&gt;generate.py + xla_gen.py]
+        REW[Execution reward&lt;br/&gt;reward.py]
+        PAIR[Pair builder&lt;br/&gt;pairs.py]
+        DPO[DPO trainer&lt;br/&gt;train_dpo.py]
+    end
+    subgraph Eval[&quot;Evaluation&quot;]
+        EC[&quot;eval_codegen.py&lt;br/&gt;HumanEval(+), MBPP(+), FIM&quot;]
+        HO[Held-out DPO pairs]
+    end
+    subgraph Serve[&quot;Serving&quot;]
+        RUN[run_moe_fim.py]
+        VSC[vscode-fim extension]
+        HUB[Hugging Face model + Space]
+    end
+
+    PFC --&gt; SFT
+    QW --&gt; SFT
+    HA --&gt; SFT
+    MOE --&gt; SFT
+    SFT --&gt; GEN
+    MPE --&gt; GEN
+    HEP --&gt; GEN
+    GEN --&gt; REW --&gt; PAIR --&gt; DPO
+    SFT -.reference.-&gt; DPO
+    SFT --&gt; EC
+    DPO --&gt; HO
+    DPO --&gt; HUB
+    SFT --&gt; RUN --&gt; VSC
+</pre></div>
+</div>
+<div class="dia-panel" id="dia-panel-2" role="tabpanel" aria-labelledby="dia-tab-2">
+<p class="dia-cap">From the training corpus to the model on your laptop.</p>
+<div class="dia" tabindex="0" role="region" aria-label="Diagram: Build and release"><pre class="mermaid" data-label="Build and release diagram" data-w="778" data-h="1708">
+flowchart TD
+    A[(The Stack Dedup&lt;br/&gt;permissive licences)] --&gt; B[prepare_fim_corpus.py&lt;br/&gt;FIM windows, 2% repo-level validation]
+    B --&gt; C[(40 FIM shards&lt;br/&gt;2M training examples)]
+    Q[Qwen2.5-Coder-1.5B Base] --&gt; D
+    C --&gt; D[SFT on 8 TPU chips&lt;br/&gt;sft_tpu.py]
+    D --&gt; E[SFT model&lt;br/&gt;base/ + moe.safetensors]
+    E --&gt; F[eval_codegen.py&lt;br/&gt;HumanEval, MBPP, FIM]
+    P[(HumanEval+ and MultiPL-E&lt;br/&gt;problems with unit tests)] --&gt; G
+    E --&gt; G[Sample 8 completions per problem&lt;br/&gt;8 chips]
+    G --&gt; H[Run unit tests]
+    H --&gt; I[(402 preference pairs)]
+    I --&gt; J[DPO on 1 chip&lt;br/&gt;frozen SFT reference]
+    E -.-&gt; J
+    J --&gt; K[CodeMind + DPO&lt;br/&gt;fp32]
+    K --&gt; L[(Cloud Storage)]
+    L --&gt; M[Convert to 16-bit&lt;br/&gt;shrink_model.py]
+    L --&gt; N[(Hugging Face&lt;br/&gt;codemind-1.5b-fp32)]
+    M --&gt; O[Laptop runtime&lt;br/&gt;VS Code inline completion]
+</pre></div>
+</div>
+<div class="dia-panel" id="dia-panel-3" role="tabpanel" aria-labelledby="dia-tab-3">
+<p class="dia-cap">What happens between a pause in typing and the inline suggestion.</p>
+<div class="dia" tabindex="0" role="region" aria-label="Diagram: Offline completion"><pre class="mermaid" data-label="Offline completion diagram" data-w="1371" data-h="521">
+sequenceDiagram
+    autonumber
+    actor Dev as Developer
+    participant VS as VS Code extension
+    participant WK as Local Python worker
+    participant LM as CodeMind (on the laptop)
+    Dev-&gt;&gt;VS: pauses typing / runs &quot;Suggest at Cursor&quot;
+    VS-&gt;&gt;WK: JSON line: code before and after the cursor
+    WK-&gt;&gt;LM: PRE prefix SUF suffix MID
+    LM--&gt;&gt;WK: middle tokens until a stop token
+    WK--&gt;&gt;VS: completion text
+    VS--&gt;&gt;Dev: inline suggestion
+    Note over VS,LM: Nothing leaves the laptop
+</pre></div>
+</div>
+</div>
+<!-- diagrams:end -->
 </section>
 
 <section class="sec" id="training"><h2>Two training stages</h2>
@@ -114,5 +210,7 @@
 </main>
 <!-- ailab:footer:start --><footer class="ailab-footer"><section class="ailab-wrap ailab-invite" data-nosnippet aria-labelledby="ailab-invite-title"><div class="ailab-invite-copy"><p class="ailab-group-label">Open to collaboration</p><h2 class="ailab-invite-title" id="ailab-invite-title">Let’s build the next experiment together</h2><p class="ailab-invite-text">I invite researchers, engineers, and open-source contributors worldwide to collaborate on AI research, from sparse Mixture-of-Experts models and retrieval to agents and efficient training on consumer-grade and cloud GPUs.</p><p class="ailab-invite-text">I welcome inquiries about AI/ML engineering and research roles.</p></div><div class="ailab-invite-actions"><a class="ailab-invite-cta is-primary" href="/contact.html">Propose a collaboration <span aria-hidden="true">→</span></a><a class="ailab-invite-cta" href="/contact.html">Recruiter inquiries <span aria-hidden="true">→</span></a></div></section><div class="ailab-wrap ailab-footer-grid" data-columns="2"><div class="ailab-footer-brand" data-nosnippet><a class="ailab-wordmark" href="/" aria-label="SS AI Lab home">SS <span aria-hidden="true">✳</span></a><p class="ailab-footer-about">Sudhanshu Shukla&#x27;s AI Lab: hands-on engineering and research on language models, retrieval, agents, training and inference.</p></div><nav class="ailab-footer-col ailab-col-projects" aria-label="Projects"><p class="ailab-group-label">Projects</p><ul><li><a href="/MedSparse-Healthcare-LLM-From-Scratch/">MedSparse Healthcare LLM</a></li><li><a href="/RAG-service/">Multi-Tenant RAG Service</a></li><li><a href="/Multi-agents-using-LangGraph/">Multi-Agent Workflows with LangGraph</a></li><li><a href="/Pre-training-and-Fine-tuning/">LLM Fine-Tuning &amp; Preference Optimization</a></li><li><a href="/Distributed-Data-Parallel-Processing/">Distributed LLM Training with PyTorch DDP</a></li><li><a href="/Parallel-LLM-Inference/">Parallel LLM Batch Inference</a></li><li><a href="/LLM-from-scratch/">Transformer Encoder from Scratch</a></li><li><a href="/Full-Fine-Training-Pre-Training-Mid-Training/">DistilBERT Full vs. Frozen Fine-Tuning</a></li><li><a href="/Transformers-Training/">Transformer Training &amp; Model Evaluation</a></li><li><a href="/Stock-market-trading-Application-using-MCP-langchain-langgraph/">MCP &amp; LangGraph Market Simulation</a></li><li><a href="https://huggingface.co/sudhanshu42844/my-tiny-llm" target="_blank" rel="noopener noreferrer">Tiny GPT-Style Language Model<span class="ailab-ext" aria-hidden="true"> ↗</span></a></li><li><a href="https://huggingface.co/sudhanshu42844/medsparse-healthcare-miriad-sft" target="_blank" rel="noopener noreferrer">MedSparse MIRIAD SFT<span class="ailab-ext" aria-hidden="true"> ↗</span></a></li><li><a href="/oncotrace/">MedSparse OncoTrace</a></li><li><a href="/Code-Mind-V2/">CodeMind V2</a></li><li><a href="/codemind/">CodeMind</a></li></ul></nav><nav class="ailab-footer-col ailab-col-lab" aria-label="AI Lab pages"><p class="ailab-group-label">AI Lab</p><ul><li><a href="/">AI Lab home</a></li><li><a href="/research/">Research</a></li><li><a href="/playground/">Model playground</a></li><li><a href="/codemind/">CodeMind</a></li><li><a href="/Code-Mind-V2/">CodeMind V2</a></li><li><a href="/oncotrace/">MedSparse OncoTrace</a></li><li><a href="/sudhanshu-shukla/">About Sudhanshu Shukla</a></li><li><a href="/orcid/">ORCID and publications</a></li><li><a href="https://orcid.org/0009-0008-1660-1544" target="_blank" rel="noopener noreferrer">ORCID 0009-0008-1660-1544 <span aria-hidden="true">↗</span></a></li><li><a href="/contact.html">Contact</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></nav><nav class="ailab-footer-col" aria-label="Elsewhere"><p class="ailab-group-label">Elsewhere</p><ul><li><a href="https://github.com/su394611-del" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li><li><a href="https://huggingface.co/sudhanshu42844" target="_blank" rel="noopener noreferrer">Hugging Face <span aria-hidden="true">↗</span></a></li><li><a href="https://pypi.org/project/medsparse-playground/" target="_blank" rel="noopener noreferrer">PyPI: medsparse-playground <span aria-hidden="true">↗</span></a></li></ul></nav></div><div class="ailab-wrap ailab-footer-bottom"><p>© 2026 Sudhanshu Shukla. Source code is Apache-2.0 unless a repository says otherwise; see each repository for third-party notices.</p><div class="ailab-footer-actions"><span class="ailab-privacy-slot" data-privacy-settings></span><a class="ailab-top-link" href="/feed.xml" type="application/rss+xml"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="19" r="2" fill="currentColor"/><path d="M3 10a11 11 0 0 1 11 11M3 4a17 17 0 0 1 17 17" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> RSS Feed</a><a class="ailab-top-link" href="#ailab-top">Back to top <span aria-hidden="true">↑</span></a></div></div></footer><!-- ailab:footer:end -->
 
+<script defer src="/assets/diagrams/view.js?v=20261230-1"></script>
+<script defer src="/assets/diagrams/diagrams.js?v=20261230-1"></script>
 </body>
 </html>

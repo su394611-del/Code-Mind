@@ -1,3 +1,0 @@
-*.vsix
-!dist/*.vsix
-__pycache__/
