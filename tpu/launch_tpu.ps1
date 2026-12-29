@@ -19,7 +19,7 @@ interruptible option (a preemption deletes the VM and any checkpoint on it).
 param(
     [ValidateSet("start", "restart", "logs", "fetch", "delete")] [string]$Action = "start",
     [ValidateSet("sft", "adapters")] [string]$Trainer = "sft",
-    [string]$Project = "codemind-516306",
+    [string]$Project = $env:GOOGLE_CLOUD_PROJECT,
     [string]$Zone = "",
     [string[]]$Zones = @("us-south1-a", "us-central1-a", "us-west4-a", "us-east5-b", "us-east1-c",
                          "us-west1-c", "europe-west4-b", "asia-southeast1-b", "asia-east1-c"),
@@ -42,6 +42,7 @@ param(
     [switch]$Resume
 )
 $ErrorActionPreference = "Stop"
+if (-not $Project) { throw "Set your Google Cloud project: pass -Project <id> or set `$env:GOOGLE_CLOUD_PROJECT." }
 $root = Split-Path -Parent $PSScriptRoot
 $zoneFile = Join-Path $PSScriptRoot "$Name.zone"
 if (-not $Zone -and (Test-Path $zoneFile)) { $Zone = (Get-Content $zoneFile -Raw).Trim() }
