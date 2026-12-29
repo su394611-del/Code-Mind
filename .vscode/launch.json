@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Qwen FIM (Local)",
+      "type": "extensionHost",
+      "request": "launch",
+      "runtimeExecutable": "${execPath}",
+      "args": [
+        "--disable-extensions",
+        "--extensionDevelopmentPath=${workspaceFolder}/offline/vscode-fim",
+        "--goto",
+        "${workspaceFolder}/offline/vscode-fim/demo.py:2:12"
+      ]
+    }
+  ]
+}
